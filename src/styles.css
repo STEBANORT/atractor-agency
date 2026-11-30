@@ -1,0 +1,107 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@layer base {
+  body {
+    font-family: "Anton", sans-serif;
+    letter-spacing: 0.02em;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  .font-display {
+    font-family: "Anton", sans-serif;
+    letter-spacing: 0.04em;
+  }
+}
+
+/*
+ * Design system definition.
+ *
+ * The @theme inline block maps CSS custom properties to Tailwind utility
+ * classes (e.g. --color-primary -> bg-primary, text-primary).
+ *
+ * The :root and .dark blocks define the actual color values using oklch.
+ * All colors MUST use oklch format.
+ *
+ * To add a new semantic color:
+ * 1. Add the variable to :root (light value) and .dark (dark value)
+ * 2. Register it in @theme inline as --color-<name>: var(--<name>)
+ */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --radius-4xl: calc(var(--radius) + 16px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-cyan: var(--cyan-accent);
+  --color-silver: var(--silver-tech);
+  --color-surface: var(--surface-secondary);
+  --font-anton: "Anton", sans-serif;
+  --font-sans: "Anton", sans-serif;
+  --font-display: "Anton", sans-serif;
+}
+
+:root {
+  --radius: 0.75rem;
+  /* Dark luxury technology palette */
+  --background: oklch(0.08 0.015 250); /* #05070B */
+  --surface-secondary: oklch(0.16 0.035 240); /* #101B2A */
+  --foreground: oklch(0.98 0.005 240); /* #FFFFFF */
+  --card: oklch(0.14 0.03 240 / 80%);
+  --card-foreground: oklch(0.98 0.005 240);
+  --popover: oklch(0.12 0.025 240);
+  --popover-foreground: oklch(0.98 0.005 240);
+  --primary: oklch(0.78 0.165 215); /* Electric Cyan #00C8FF */
+  --primary-foreground: oklch(0.08 0.015 250);
+  --secondary: oklch(0.2 0.04 240);
+  --secondary-foreground: oklch(0.95 0.01 240);
+  --muted: oklch(0.18 0.03 240);
+  --muted-foreground: oklch(0.72 0.025 240); /* #A5B4C3 */
+  --accent: oklch(0.22 0.045 235);
+  --accent-foreground: oklch(0.98 0.005 240);
+  --destructive: oklch(0.55 0.22 25);
+  --destructive-foreground: oklch(0.98 0 0);
+  --border: oklch(0.3 0.05 240 / 30%);
+  --input: oklch(0.25 0.04 240 / 50%);
+  --ring: oklch(0.78 0.165 215);
+  --cyan-accent: oklch(0.78 0.165 215); /* #00C8FF */
+  --silver-tech: oklch(0.85 0.02 240); /* #C7D2DD */
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+  }
+}

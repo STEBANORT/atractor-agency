@@ -1,0 +1,393 @@
+export const enCommon = {
+  nav: {
+    home: "Home",
+    solutions: "Solutions",
+    howItWorks: "How it works",
+    industries: "Industries",
+    about: "About",
+    faq: "FAQ",
+    contact: "Contact",
+    cta: "Request a demo",
+  },
+  hero: {
+    badge: "DESIGNED FOR SERVICE BUSINESSES",
+    title1: "NO UNANSWERED CALL.",
+    title2: "NO UNATTENDED OPPORTUNITY.",
+    subtitle:
+      "Your AI receptionist answers calls and messages 24/7, asks the right questions, records your clients' data and books appointments directly in your calendar.",
+    ctaPrimary: "Request a demo",
+    ctaSecondary: "See how it works",
+    benefit1: "Answers calls even during nights, weekends and holidays.",
+    benefit2: "Responds using your business information, services and coverage areas.",
+    benefit3: "Coordinates appointments and routes information to the right team.",
+    card1Title: "Incoming Call · After Hours",
+    card1Text: '"Hi, I have a water leak in my water heater and I need help."',
+    card1Meta1: "01:14 AM",
+    card1Meta2: "Answering ✓",
+    card2Title: "ATRACTOR Voice Agent",
+    card2Text:
+      '"Let\'s gather the information to handle your request. Were you able to shut the main valve?"',
+    card2Meta1: "Qualifying urgency",
+    card2Meta2: "Active ✓",
+    card3Title: "Request Registered",
+    card3Text: "Water leak · Ñuñoa · Valve closed · Technical visit coordinated by availability.",
+    card3Meta1: "Summary to team",
+    card3Meta2: "Registered ✓",
+  },
+  callDemo: {
+    badge: "CALL DEMONSTRATION",
+    title1: "THIS IS HOW YOUR AI RESPONDS",
+    title2: "WHEN NO ONE ELSE IS AVAILABLE.",
+    company: "Servicios Técnicos Martínez",
+    status: "Incoming call · Outside business hours",
+    time: "01:14 AM",
+    finalStatus: "Request registered",
+    detailsTitle: "Recorded details",
+    details: [
+      "Water leak",
+      "District: Ñuñoa",
+      "Main valve closed",
+      "Technical visit requested",
+      "Summary for the team",
+    ],
+    simulationTag: "Illustrative simulation",
+    dialogue: [
+      { speaker: "caller", text: "Hi, I have a water leak in my water heater and I need help." },
+      {
+        speaker: "agent",
+        text: "I'm sorry to hear that. Let's gather the information to handle your request. Were you able to shut the main valve?",
+      },
+      { speaker: "caller", text: "Yes, but I need a technician to come. I'm in Ñuñoa." },
+      {
+        speaker: "agent",
+        text: "Understood. I'll check service availability and register your address.",
+      },
+      { speaker: "caller", text: "Perfect, thank you." },
+      {
+        speaker: "agent",
+        text: "Your request has been registered. We'll confirm availability according to the calendar and the service conditions.",
+      },
+    ],
+  },
+  problem: {
+    badge: "THE COST OF NOT ANSWERING",
+    title1: "A MISSED CALL CAN BE",
+    title2: "A CUSTOMER WHO NEVER RETURNS.",
+    card1Title: "The call no one answers",
+    card1Text:
+      "A customer calls while the team is working. No one can answer. The customer looks for another option.",
+    card2Title: "The response that arrives too late",
+    card2Text:
+      "The customer leaves a message. The company contacts them hours later. They may have already hired another service.",
+    card3Title: "The cost of permanent coverage",
+    card3Text:
+      "Answering every call requires staff availability, shift coordination and operational resources. Automation complements the team's work.",
+    closing:
+      "WITH ATRACTOR.AGENCY, YOUR ATTENTION DOESN'T DEPEND ON SOMEONE BEING AVAILABLE TO ANSWER.",
+  },
+  indicators: {
+    badge: "OPERATIONAL BENEFITS",
+    title1: "TECHNOLOGY THAT",
+    title2: "WORKS FOR YOUR BUSINESS",
+    items: [
+      {
+        value: "24/7",
+        title: "Continuous attention",
+        text: "Attention during nights, weekends and holidays.",
+      },
+      {
+        value: "0",
+        title: "Automated response",
+        text: "Initial attention without waiting for an operator to be available.",
+      },
+      {
+        value: "∞",
+        title: "Connected calendar",
+        text: "Appointment coordination according to configured availability.",
+      },
+    ],
+  },
+  twoSolutions: {
+    badge: "TWO CHANNELS, ONE SMART RECEPTION",
+    title1: "A SMART RECEPTION FOR",
+    title2: "YOUR PHONE AND YOUR WEBSITE.",
+    subtitle:
+      "Two channels connected with your company's information, ready to deliver coherent answers to clients and prospects.",
+    voice: {
+      name: "ATRACTOR VOICE",
+      headline: "YOUR NEW PHONE AGENT NEVER STOPS ANSWERING.",
+      desc: "Answers incoming calls automatically, greets with your company name, qualifies prospects and books appointments according to configured rules.",
+      features: [
+        "Answers incoming calls automatically",
+        "Greets using your company name",
+        "Asks personalized qualification questions",
+        "Answers inquiries about the business services",
+        "Checks availability through compatible integrations",
+        "Books appointments according to configured rules",
+        "Records client data",
+        "Generates call summaries",
+        "Allows reviewing transcriptions when the integration supports it",
+        "Registers contacts in the CRM",
+        "Can send notifications to staff",
+        "Allows designing human handoff protocols",
+        "Attends outside business hours",
+        "Supports flows for different departments or services",
+      ],
+      panelTitle: "CALLS ANSWERED DURING THE NIGHT",
+      panelTag: "Demo data",
+      calls: [
+        { time: "18:42", subject: "AC not cooling", status: "Booked" },
+        { time: "20:15", subject: "Quote request", status: "Prospect" },
+        { time: "23:03", subject: "Heating issue", status: "Priority" },
+        { time: "01:27", subject: "Thermostat inquiry", status: "Answered" },
+        { time: "05:58", subject: "New installation", status: "Pending" },
+      ],
+      cta: "Explore ATRACTOR VOICE",
+    },
+    chat: {
+      name: "ATRACTOR CHAT",
+      headline: "TURN YOUR WEBSITE VISITORS INTO COMMERCIAL CONVERSATIONS.",
+      desc: "Greets visitors, answers questions about products and services, gathers requests and coordinates bookings on your website.",
+      features: [
+        "Greets visitors",
+        "Answers questions about products and services",
+        "Offers information based on the company knowledge base",
+        "Requests name and phone",
+        "Gathers the details of a request",
+        "Checks availability when integrated with the calendar",
+        "Coordinates bookings",
+        "Registers information in the CRM",
+        "Can transfer inquiries to human teams",
+        "Works on compatible websites",
+        "Adapts to different industries",
+        "Can operate outside business hours",
+      ],
+      company: "Automotora Rivera",
+      dialogue: [
+        {
+          speaker: "agent",
+          text: "Hi! Welcome to Automotora Rivera. How can we help you today?",
+        },
+        {
+          speaker: "client",
+          text: "I need to replace the brake pads on a 2019 Honda Civic.",
+        },
+        {
+          speaker: "agent",
+          text: "Sure. We can help with a quote and coordinate a visit. Would you like us to check availability?",
+        },
+        { speaker: "client", text: "Yes, please." },
+        {
+          speaker: "agent",
+          text: "Perfect. Can you share your name and phone to continue?",
+        },
+      ],
+      cta: "Explore ATRACTOR CHAT",
+    },
+  },
+  howItWorks: {
+    badge: "METHODOLOGY",
+    title1: "WE CONFIGURE THE INTELLIGENCE.",
+    title2: "YOUR COMPANY LEVERAGES THE OPPORTUNITIES.",
+    steps: [
+      {
+        title: "We learn your business",
+        text: "We gather information about services, schedules, coverage area, frequent questions, commercial procedures, booking requirements and handoff criteria.",
+      },
+      {
+        title: "We design your agent",
+        text: "We configure the agent according to the company's processes. We connect phone, add the chat to the website, integrate calendars, connect the CRM, test conversations and adjust responses.",
+      },
+      {
+        title: "Your agent starts answering",
+        text: "The agent manages the defined interactions. The business receives the recorded information and reviews the requests that require human follow-up. Timelines depend on complexity and integrations.",
+      },
+    ],
+  },
+  industriesHome: {
+    badge: "SECTORAL ADAPTABILITY",
+    title1: "UNDERSTANDS YOUR BUSINESS.",
+    title2: "SPEAKS YOUR CLIENTS' LANGUAGE.",
+    subtitle:
+      "Each industry has its own language, urgencies and flows. We configure specific agents for the reality of your business.",
+    selectorTitle: "SELECT AN INDUSTRY",
+    industries: [
+      {
+        key: "climatizacion",
+        name: "Climate & heating",
+        scenario: "My heating stopped working during the night.",
+        actions: [
+          "Gathers information",
+          "Identifies the urgency",
+          "Records address",
+          "Checks configured availability",
+          "Notifies the corresponding team",
+        ],
+      },
+      {
+        key: "gasfiteria",
+        name: "Plumbing",
+        scenario: "I have a water leak.",
+        actions: [
+          "Identifies the type of problem",
+          "Asks for location",
+          "Records contact data",
+          "Coordinates the assistance request",
+        ],
+      },
+      {
+        key: "dental",
+        name: "Dental clinics",
+        scenario: "I need to book a dental cleaning.",
+        actions: [
+          "Identifies the service",
+          "Requests administrative data",
+          "Checks schedules",
+          "Proposes an available slot",
+          "Confirms according to integration",
+        ],
+      },
+      {
+        key: "automotriz",
+        name: "Auto shops",
+        scenario: "I need a brake inspection.",
+        actions: [
+          "Asks for make and model",
+          "Identifies the service",
+          "Requests contact",
+          "Records the quote or booking",
+        ],
+      },
+      {
+        key: "constructoras",
+        name: "Builders & contractors",
+        scenario: "I need a quote for an extension.",
+        actions: [
+          "Asks for the project type",
+          "Asks for location",
+          "Gathers background",
+          "Coordinates an evaluation",
+        ],
+      },
+      {
+        key: "maquinaria",
+        name: "Industrial machinery",
+        scenario: "I need information about a forklift.",
+        actions: [
+          "Identifies technical requirements",
+          "Asks for capacity and application",
+          "Records the data",
+          "Routes to specialized sales",
+        ],
+      },
+    ],
+  },
+  industriesGrid: {
+    badge: "BUSINESS SECTORS",
+    title1: "ARTIFICIAL INTELLIGENCE FOR",
+    title2: "COMPANIES LIKE YOURS.",
+    items: [
+      "Climate",
+      "Plumbing",
+      "Dental clinics",
+      "Auto shops",
+      "Builders",
+      "Insurance brokers",
+      "Industrial machinery",
+      "Medical centers",
+      "Real estate",
+      "Transport companies",
+      "Professional services",
+      "Maintenance companies",
+    ],
+    cta: "See all industries",
+  },
+  benefits: {
+    badge: "BENEFITS",
+    title1: "TECHNOLOGY THAT",
+    title2: "WORKS FOR YOUR BUSINESS",
+    items: [
+      "Attention available 24/7 without interruptions",
+      "Lower waiting time for the user",
+      "More contact opportunities attended",
+      "Automation of repetitive tasks",
+      "Better continuity and consistency of attention",
+      "Structured record of each interaction",
+      "Automatic coordination and confirmation of appointments",
+      "Fluid and professional conversation experience",
+      "Capacity to manage high volumes of inquiries",
+    ],
+  },
+  faq: {
+    badge: "WE RESOLVE YOUR DOUBTS",
+    title1: "FREQUENTLY",
+    title2: "ASKED QUESTIONS",
+    subtitle:
+      "Technical and operational information about the adoption of artificial intelligence agents in your company.",
+    items: [
+      {
+        q: "What is an artificial intelligence agent?",
+        a: "It is an advanced software system capable of maintaining contextual conversations in real time, understanding user intent in natural language and executing concrete actions such as qualifying prospects, checking availability and scheduling appointments in calendars.",
+      },
+      {
+        q: "How does it differ from a traditional chatbot?",
+        a: "A traditional chatbot operates through rigid button menus that frustrate the customer when they ask a free-form question. An AI agent understands informal language, interruptions, local terms and responds fluidly synthesizing real information from your company.",
+      },
+      {
+        q: "Can it answer real phone calls?",
+        a: "Yes. Through integration with compatible phone lines or PBX systems, the voice agent answers on the first ring with natural pronunciation and executive intonation, attending simultaneous calls without wait times.",
+      },
+      {
+        q: "Can it attend several inquiries simultaneously?",
+        a: "Yes. AI agents can manage multiple calls and web conversations in parallel without queues or quality degradation.",
+      },
+      {
+        q: "Can it schedule directly in my calendar?",
+        a: "Yes. It connects with business calendars to check availability, avoid overbooking and send immediate confirmations to the client.",
+      },
+      {
+        q: "Can it integrate with my website?",
+        a: "Yes. It is incorporated through a lightweight script that deploys a modern widget aligned with the colors and corporate identity of your brand.",
+      },
+      {
+        q: "Can it connect with channels like WhatsApp?",
+        a: "Yes, it is a configurable capability subject to evaluation of the company's official channels and numbers.",
+      },
+      {
+        q: "Can it integrate with my CRM?",
+        a: "We design the integrations to synchronize names, phone numbers, call summaries and commercial statuses with your databases or management systems.",
+      },
+      {
+        q: "How is it trained with my company's information?",
+        a: "We feed the agent your official documentation: frequently asked questions, service catalog, attention policies, schedules and ethical limits, creating a private and secure knowledge base.",
+      },
+      {
+        q: "What happens when the AI does not know how to respond?",
+        a: "The agent transparently recognizes its limits and proceeds to transfer the call to a human executive or to register the inquiry for later contact.",
+      },
+      {
+        q: "Can it hand off a conversation to a person?",
+        a: "Yes. Handoff protocols are configured so that, in complex or sensitive cases, the conversation is transferred to the corresponding human team.",
+      },
+      {
+        q: "How is personal data protected?",
+        a: "We operate under strict privacy standards. The information of your clients is channeled through encrypted protocols and is not used to train external public models.",
+      },
+      {
+        q: "How long does an implementation take?",
+        a: "The timeline varies according to the complexity of the flows, number of channels and systems to integrate. After the initial diagnostic session, a technical schedule by stages is defined.",
+      },
+      {
+        q: "How is the cost of the service defined?",
+        a: "Each project is quoted on a custom basis according to the estimated monthly volume of calls or messages, the required channels and the level of system integration. We invite you to request a personalized proposal.",
+      },
+    ],
+  },
+  contactBanner: {
+    title1: "YOUR BUSINESS CAN CLOSE.",
+    title2: "YOUR OPPORTUNITIES DON'T.",
+    subtitle:
+      "Request a demo and discover how an artificial intelligence agent can transform the attention and commercial processes of your company.",
+    cta: "Request a demo",
+  },
+};
